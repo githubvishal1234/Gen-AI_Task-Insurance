@@ -1,0 +1,248 @@
+Email 1:
+Hello Team,
+Customer Name: Ravi Kumar
+Policy Number: POL-982341
+Claim Amount: Rs. 75,000
+Date of Incident: 12-Jan-2025
+Please process this claim.
+Regards.
+
+---
+
+Email 2:
+Dear Insurance,
+This is Anita Sharma writing regarding a health insurance claim.
+Policy No: HL-556677
+Amount Claimed: 120000 INR
+Thanks.
+
+---
+
+Email 3:
+Hi,
+My name is Suresh Reddy.
+I met with an accident yesterday.
+Please guide me on claim procedure.
+Thanks.
+
+---
+
+Email 4:
+Respected Team,
+Customer: Meena Reddy
+Policy ID: CAR-889900
+Date: 03/02/2025
+
+---
+
+Email 5:
+Hello,
+Name: Arjun Patel
+Policy Number: LIFE-334455
+Claim Amount: 250000
+Date: 2024-12-28
+
+---
+
+Email 6:
+Dear Sir/Madam,
+This mail is to notify about a claim.
+Customer Name: Kiran Rao
+Policy No: MED-111222
+Claim Amount: Rs. 45,000
+
+---
+
+Email 7:
+Hi Team,
+Customer Name: Pooja Singh
+Policy Number: CAR-772211
+Date of Claim: 2025-01-10
+
+---
+
+Email 8:
+Hello,
+This is regarding my insurance.
+Policy Number: TRV-998877
+Amount Claimed: Rs. 30,000
+
+---
+
+Email 9:
+Dear Support,
+Name: Mohan Das
+Policy No: HL-443322
+Claim Amount: 98000
+Date: 14-01-2025
+
+---
+
+Email 10:
+Respected Sir,
+Customer Name: Neha Verma
+Policy Number: LIFE-223344
+Claim Amount: 150000
+
+---
+
+Email 11:
+Hi,
+Customer Name: Ajay Kumar
+Policy No: CAR-111999
+Date: 2025/02/01
+
+---
+
+Email 12:
+Hello Team,
+Name: Sneha Iyer
+Policy ID: MED-555666
+Claim Amount: Rs. 67000
+Date: 19-Jan-2025
+
+---
+
+Email 13:
+Dear Team,
+Policy Number: TRV-123321
+Claim Amount: 40000
+
+---
+
+Email 14:
+Hello,
+Customer: Ramesh Babu
+Date of Claim: 2025-01-22
+
+---
+
+Email 15:
+Hi,
+This is regarding insurance claim.
+Name: Kavya Nair
+Policy No: HL-888777
+Amount Claimed: 54000
+
+---
+
+Email 16:
+Dear Insurance Team,
+Customer Name: Sanjay Gupta
+Policy Number: LIFE-990011
+Claim Amount: Rs. 300000
+Date: 2025-01-05
+
+---
+
+Email 17:
+Hello Team,
+Name: Anjali Mishra
+Policy ID: CAR-221133
+Date: 2024-12-30
+
+---
+
+Email 18:
+Hi Support,
+Customer Name: Prakash Rao
+Policy Number: MED-776655
+Claim Amount: 89000
+
+---
+
+Email 19:
+Respected Team,
+Policy Number: HL-665544
+Claim Amount: 100000
+Date: 2025-02-02
+
+---
+
+Email 20:
+Hello,
+Customer Name: Nitin Jain
+Policy Number: TRV-334455
+Date: 2025-01-18
+
+---
+
+Email 21:
+Dear Sir,
+Name: Divya Malhotra
+Policy No: LIFE-889900
+Claim Amount: 210000
+
+---
+
+Email 22:
+Hello Team,
+Customer: Rahul Mehta
+Policy Number: CAR-456789
+Claim Amount: Rs. 67000
+Date: 2025-01-09
+
+---
+
+Email 23:
+Hi,
+Policy Number: MED-998877
+Amount Claimed: 45000
+
+---
+
+Email 24:
+Dear Insurance,
+Customer Name: Pankaj Sharma
+Policy No: HL-334455
+Claim Amount: 130000
+Date: 2024-12-20
+
+---
+
+Email 25:
+Hello,
+Name: Swati Kulkarni
+Policy Number: CAR-667788
+Date of Claim: 2025-02-01
+
+---
+
+Email 26:
+Dear Team,
+Customer Name: Aman Verma
+Policy Number: LIFE-998811
+Claim Amount: 175000
+
+---
+
+Email 27:
+Hi Support,
+Policy ID: MED-123789
+Claim Amount: 60000
+Date: 2025-01-28
+
+---
+
+Email 28:
+Hello,
+Customer Name: Ritu Saxena
+Policy No: CAR-909090
+Date: 2025-02-03
+
+---
+
+Email 29:
+Dear Team,
+Name: Vinod Khanna
+Policy Number: HL-111333
+Claim Amount: 92000
+
+---
+
+Email 30:
+Hello Insurance,
+Customer Name: Alok Mishra
+Policy Number: TRV-555444
+Claim Amount: 35000
+Date: 2025-01-15

@@ -1,0 +1,10 @@
+# fastapi
+# uvicorn
+# requests
+# pdfplumber
+# pydantic
+# gradio
+
+gradio
+pdfplumber
+pydantic
